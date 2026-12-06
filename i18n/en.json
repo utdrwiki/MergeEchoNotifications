@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Luka Simić"
+		]
+	},
+	"mergeechonotifications-desc": "Moves all Echo notifications into the alert menu."
+}

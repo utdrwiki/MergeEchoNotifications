@@ -1,0 +1,33 @@
+{
+	"name": "MergeEchoNotifications",
+	"author": [
+		"[https://kocka.tech/ Luka Simić]"
+	],
+	"url": "https://undertale.wiki/",
+	"descriptionmsg": "mergeechonotifications-desc",
+	"license-name": "MIT",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.47.0",
+		"extensions": {
+			"Echo": "*"
+		}
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\MergeEchoNotifications\\": "includes/"
+	},
+	"Hooks": {
+		"BeforeCreateEchoEvent": "main"
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\MergeEchoNotifications\\Hooks"
+		}
+	},
+	"MessagesDirs": {
+		"MergeEchoNotifications": [
+			"i18n"
+		]
+	},
+	"manifest_version": 2
+}
