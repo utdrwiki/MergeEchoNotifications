@@ -32,7 +32,18 @@ jobs:
           repository: wikimedia/mediawiki
           ref: ${{ matrix.mw }}
           path: mediawiki
-          submodules: recursive
+      - name: Check out Echo
+        uses: actions/checkout@v4
+        with:
+          repository: wikimedia/mediawiki-extensions-Echo
+          ref: ${{ matrix.mw }}
+          path: mediawiki/extensions/Echo
+      - name: Check out Thanks
+        uses: actions/checkout@v4
+        with:
+          repository: wikimedia/mediawiki-extensions-Thanks
+          ref: ${{ matrix.mw }}
+          path: mediawiki/extensions/Thanks
       - name: Check out MergeEchoNotifications
         uses: actions/checkout@v4
         with:
